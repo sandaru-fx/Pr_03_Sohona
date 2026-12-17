@@ -144,7 +144,7 @@ export function ContactClient() {
           className="pointer-events-none absolute inset-x-0 bottom-0 z-[1] h-20 bg-gradient-to-t from-[#0B0D0F]/25 to-transparent"
         />
 
-        <div className="relative z-10 mx-auto flex min-h-[calc(100vh-6rem)] w-full max-w-7xl flex-col justify-center px-10 pt-20 sm:px-14 lg:px-20 sm:pt-24">
+        <div className="relative z-10 mx-auto flex min-h-[calc(100vh-6rem)] w-full max-w-[1600px] flex-col justify-center px-4 pt-20 sm:px-6 lg:px-8 sm:pt-24">
           <motion.div 
             initial="hidden"
             animate="visible"
@@ -186,7 +186,7 @@ export function ContactClient() {
           whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
           variants={containerVariants}
-          className="mx-auto grid max-w-7xl items-center gap-16 px-10 py-24 sm:grid-cols-2 sm:gap-20 lg:gap-24 sm:px-14 lg:px-20 sm:py-32"
+          className="mx-auto grid max-w-[1600px] items-center gap-16 px-4 py-24 sm:grid-cols-2 sm:gap-20 lg:gap-24 sm:px-6 lg:px-8 sm:py-32"
         >
           <motion.div variants={itemVariants} className="relative aspect-[16/9] w-full overflow-hidden rounded-xl bg-[#121518]">
             <Image
@@ -219,7 +219,7 @@ export function ContactClient() {
         </motion.div>
       </section>
 
-      <div className="mx-auto w-full max-w-7xl flex-1 px-10 py-24 sm:px-14 lg:px-20 sm:py-32">
+      <div className="mx-auto w-full max-w-[1600px] flex-1 px-4 py-24 sm:px-6 lg:px-8 sm:py-32">
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-20">
           
           <div className="flex flex-col gap-12">

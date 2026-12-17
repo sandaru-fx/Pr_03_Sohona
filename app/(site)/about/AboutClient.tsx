@@ -68,7 +68,7 @@ export function AboutClient() {
         <div className="pointer-events-none absolute inset-y-0 left-0 z-[1] w-full max-w-3xl bg-gradient-to-r from-[#0B0D0F]/95 via-[#0B0D0F]/70 to-transparent sm:w-[60%]" />
         <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[1] h-32 bg-gradient-to-t from-[#0B0D0F] to-transparent" />
 
-        <div className="relative z-10 mx-auto flex min-h-[calc(100vh-6rem)] w-full max-w-7xl flex-col justify-center px-10 pt-20 sm:px-14 lg:px-20 sm:pt-24">
+        <div className="relative z-10 mx-auto flex min-h-[calc(100vh-6rem)] w-full max-w-[1600px] flex-col justify-center px-4 pt-20 sm:px-6 lg:px-8 sm:pt-24">
           <motion.div
             variants={staggerContainer}
             initial="hidden"
@@ -114,7 +114,7 @@ export function AboutClient() {
 
       {/* Sticky Split-Screen Core Values */}
       <section className="relative bg-[#0B0D0F] border-b border-border hidden md:block">
-        <div className="mx-auto max-w-7xl flex items-start px-10 lg:px-20">
+        <div className="mx-auto max-w-[1600px] flex items-start px-4 sm:px-6 lg:px-8">
           
           {/* Left Sticky Image Container */}
           <div className="sticky top-24 w-1/2 h-[calc(100vh-12rem)] py-10 pr-10">
@@ -242,7 +242,7 @@ export function AboutClient() {
       {/* Final Call to Action */}
       <section className="relative overflow-hidden bg-[#0B0D0F]">
         <div className="absolute top-0 right-0 h-[400px] w-[400px] rounded-full bg-blue-900/10 blur-[150px]" />
-        <div className="mx-auto max-w-7xl px-10 py-32 sm:px-14 lg:px-20 sm:py-40">
+        <div className="mx-auto max-w-[1600px] px-4 py-32 sm:px-6 lg:px-8 sm:py-40">
           <motion.div 
              initial={{ opacity: 0, y: 30 }}
              whileInView={{ opacity: 1, y: 0 }}

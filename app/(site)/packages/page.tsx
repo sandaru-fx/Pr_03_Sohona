@@ -112,7 +112,7 @@ export default function PackagesPage() {
 
       {/* PACKAGES SHOWCASE */}
       <section className="relative pb-32 pt-20">
-        <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-20">
+        <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
           <div className="grid gap-8 lg:grid-cols-3">
             {PACKAGES.map((pkg) => {
               const isPremium = pkg.years === 100;

@@ -10,6 +10,7 @@ const links = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/packages", label: "Packages" },
+  { href: "/reviews", label: "Reviews" },
   { href: "/contact", label: "Contact" },
 ] as const;
 
@@ -44,7 +45,7 @@ export function SiteHeader({ pathname }: SiteHeaderProps) {
         <div className="hidden md:flex flex-1 justify-center">
           <nav
             aria-label="Primary"
-            className="flex items-center gap-5 lg:gap-7"
+            className="flex items-center gap-7 lg:gap-10"
           >
             {links.map((link) => {
               const active =
@@ -56,7 +57,7 @@ export function SiteHeader({ pathname }: SiteHeaderProps) {
                   key={link.href}
                   href={link.href}
                   className={cn(
-                    "rounded-lg px-4 py-2.5 text-base font-semibold tracking-wide transition duration-300 sm:text-lg",
+                    "rounded-lg px-4 py-2.5 text-lg font-semibold tracking-wide transition duration-300 lg:text-xl",
                     active
                       ? "bg-gold-subtle text-gold"
                       : "text-[#F5F1E8] hover:bg-[#181C20] hover:text-white",

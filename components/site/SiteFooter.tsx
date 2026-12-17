@@ -16,7 +16,7 @@ export function SiteFooter() {
         <div className="absolute inset-0 bg-gradient-to-t from-[#0B0D0F]/95 via-[#0B0D0F]/70 to-[#0B0D0F]/20" />
       </div>
 
-      <div className="relative z-10 mx-auto flex max-w-7xl flex-col gap-12 px-10 py-24 sm:px-14 lg:px-20 sm:py-32">
+      <div className="relative z-10 mx-auto flex max-w-[1600px] flex-col gap-12 px-4 py-24 sm:px-6 lg:px-8 sm:py-32">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-3">
           {/* Brand & Tagline */}
           <div className="flex flex-col gap-6">
